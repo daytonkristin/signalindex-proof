@@ -14,5 +14,23 @@ SignalIndex is a local-first, source-linked pricing and platform-change evidence
 
 The diagnostic is an informational preview, **not** the commercial product. This public repository excludes proprietary source, private signing material, buyer data, audit ledgers, and commercial ZIPs. Commercial availability is distinct from independent security certification or successful paid customer activation.
 
+## Evidence behind a real pricing alert
+
+On October 7, 2026, Anthropic announced that Claude Sonnet 5.5 prompt-cache reads fell from $0.20 to $0.10 USD per million tokens. [AIWatch's operator documented the alert at 18:02 UTC](https://github.com/bentleypark/aiwatch/issues/1570#phase-1-data-read-2026-10-30).
+
+The announcement is absent from the October 1 RSS capture and appears in the October 30 capture. The later entry supplies both rates. The dates identify the repository captures and the operator's record supplies the alert time.
+
+> from $0.20 USD to $0.10 USD per million tokens: 0.05x the base input price instead of 0.1x.
+
+[Open the evidence record](provider-change-receipt.json) for the pinned capture links, SHA-256 digests, and excerpt diff. [Download the HTML evidence page](VeriProof_Provider_Change_Example.html) for an offline view.
+
+The [replay script](replay_provider_change.py) uses Python 3 and internet access. It verifies both pinned captures and reproduces the evidence record.
+
+```sh
+python3 replay_provider_change.py
+```
+
+The historical rate comes from the release announcement, and delivery comes from the operator's public record.
+
 ## Rights and evaluation
 See [RIGHTS.md](RIGHTS.md) and the [public rights policy](https://daytonkristin.github.io/veriproof/rights.html). Existing permissions and lawful exceptions remain unaffected. No new general software or model-training license is granted.

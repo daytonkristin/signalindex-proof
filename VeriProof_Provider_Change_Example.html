@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VeriProof Systems | Anthropic provider change evidence</title>
+<style>
+  :root { color-scheme: light; --ink: #16261f; --quiet: #435a50; --accent: #175139; --line: #cdd9d1; --card: #fff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f2f5ef; color: var(--ink); font: 16px/1.55 system-ui, sans-serif; }
+  main { max-width: 58rem; margin: 0 auto; padding: 2.5rem clamp(1rem, 4vw, 2.5rem) 3rem; }
+  h1, h2, h3, p { margin: 0; }
+  h1 { max-width: 24ch; font: 600 clamp(2.2rem, 6vw, 3.65rem)/1.04 Georgia, serif; letter-spacing: -.035em; }
+  h2 { margin-bottom: .65rem; font-size: 1.27rem; line-height: 1.25; }
+  h3 { font-size: 1.15rem; }
+  a { color: var(--accent); text-decoration-thickness: .08em; text-underline-offset: .16em; }
+  a:focus-visible, summary:focus-visible { outline: 3px solid #8c4800; outline-offset: 3px; }
+  .brand { margin-bottom: 1.1rem; }
+  .eyebrow { color: var(--accent); font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; }
+  .lead { color: var(--quiet); margin-top: .8rem; }
+  .rates { display: flex; flex-wrap: wrap; align-items: baseline; gap: .6rem; margin-top: 1.1rem; }
+  .rates strong { color: var(--accent); font-size: clamp(1.55rem, 5vw, 2rem); letter-spacing: -.04em; }
+  .rates span { color: var(--quiet); }
+  .alert { margin: 1.45rem 0 1.65rem; border-left: 3px solid var(--accent); padding: .55rem .9rem; background: #e4eee5; }
+  .alert a { white-space: normal; }
+  .capture-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+  .capture { padding: 1.05rem; background: var(--card); border: 1px solid var(--line); border-radius: .55rem; }
+  .finding { font-weight: 650; margin-top: .42rem; }
+  .muted { color: var(--quiet); }
+  .capture-links { display: flex; flex-wrap: wrap; gap: .25rem .85rem; margin-top: .7rem; }
+  details { margin-top: .75rem; font-size: .875rem; }
+  summary { cursor: pointer; color: var(--accent); width: max-content; max-width: 100%; }
+  .hash code { overflow-wrap: anywhere; }
+  section + section { margin-top: 1.65rem; }
+  pre { background: #14241d; color: #e8f4eb; border-radius: .55rem; padding: .95rem; line-height: 1.55; margin: .6rem 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .added { color: #b5f3cb; }
+  .actions { display: flex; flex-wrap: wrap; gap: .6rem; margin: .9rem 0; }
+  .button { display: inline-block; padding: .52rem .82rem; border-radius: .4rem; border: 1px solid var(--accent); background: var(--accent); color: #fff; font-weight: 650; text-decoration: none; }
+  .secondary { color: var(--accent); background: transparent; }
+  .button:hover { text-decoration: underline; }
+  footer { color: var(--quiet); border-top: 1px solid var(--line); margin-top: 1.65rem; padding-top: .9rem; font-size: .88rem; }
+  @media (max-width: 38rem) { .capture-grid { grid-template-columns: 1fr; } main { padding-top: 1.45rem; } }
+  @media print { body { background: #fff; } pre { background: #fff; color: #111; border: 1px solid #bbb; } .added { color: #111; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="brand eyebrow">VeriProof Systems</p>
+    <h1>Evidence behind an Anthropic pricing alert</h1>
+    <p class="lead">Claude Sonnet 5.5 prompt-cache reads, announced <time datetime="2026-10-07">October 7, 2026</time>.</p>
+    <p class="rates"><strong>$0.20 to $0.10</strong>
+      <span>USD per million tokens, as announced</span></p>
+  </header>
+  <aside class="alert" aria-label="Corresponding operator alert">
+    <strong>AIWatch operator alert, as reported by the operator</strong> · <time datetime="2026-10-07T18:02:00Z">October 7, 2026 at 18:02 UTC</time><br>
+    <a href="https://github.com/bentleypark/aiwatch/issues/1570#phase-1-data-read-2026-10-30">Operator confirmation in AIWatch issue #1570</a>
+  </aside>
+  <section aria-labelledby="captures">
+    <h2 id="captures">Two captures of the provider feed</h2>
+    <div class="capture-grid"><article class="capture">
+        <p class="eyebrow">Before</p>
+        <h3><time datetime="2026-10-01">2026-10-01</time></h3>
+        <p class="finding">Announcement absent</p>
+        <p class="muted">The October 7 entry is absent from this captured feed.</p>
+        <p class="capture-links"><a href="https://github.com/bentleypark/aiwatch/blob/ca6d0060040453efff3605493e8aaa85cf20d3f3/worker/src/__tests__/fixtures/anthropic-release-notes-2026-10-01.xml">Pinned RSS capture</a>
+          <a href="https://raw.githubusercontent.com/bentleypark/aiwatch/ca6d0060040453efff3605493e8aaa85cf20d3f3/worker/src/__tests__/fixtures/anthropic-release-notes-2026-10-01.xml">Raw XML</a>
+          <a href="https://github.com/bentleypark/aiwatch/pull/1576">Capture record</a></p>
+        <details><summary>File integrity</summary>
+          <p>197,210 bytes</p>
+          <p class="hash"><strong>SHA-256</strong> <code>95ad269de9a28e5f1f93d90b6c300c1f02565deb10389608041b492daefcdc29</code></p>
+        </details>
+    </article><article class="capture">
+        <p class="eyebrow">After</p>
+        <h3><time datetime="2026-10-30">2026-10-30</time></h3>
+        <p class="finding">Announcement present</p>
+        <p class="muted">AIWatch retained September onward in this fixture.</p>
+        <p class="capture-links"><a href="https://github.com/bentleypark/aiwatch/blob/2d0c565e5da781af6009fc7526be61c967ce5d08/worker/src/__tests__/fixtures/anthropic-release-notes-2026-10-30.xml">Pinned RSS capture</a>
+          <a href="https://raw.githubusercontent.com/bentleypark/aiwatch/2d0c565e5da781af6009fc7526be61c967ce5d08/worker/src/__tests__/fixtures/anthropic-release-notes-2026-10-30.xml">Raw XML</a>
+          <a href="https://github.com/bentleypark/aiwatch/pull/1866">Capture record</a></p>
+        <details><summary>File integrity</summary>
+          <p>58,571 bytes</p>
+          <p class="hash"><strong>SHA-256</strong> <code>01042b690b4c4267a4ad7c1b1e7098f2c5725564daad35dfb8600ea70b83daca</code></p>
+        </details>
+    </article></div>
+  </section>
+  <section aria-labelledby="diff">
+    <h2 id="diff">Exact excerpt added to the captured feed</h2>
+    <pre><code>--- 2026-10-01
++++ 2026-10-30
+@@ -0,0 +1 @@
+<span class="added">+from $0.20 USD to $0.10 USD per million tokens: 0.05x the base input price instead of 0.1x.</span></code></pre>
+    <p class="muted">The October 30 capture contains both rates in one announcement. The October 1 capture establishes that the entry was absent on that date. The alert time comes from AIWatch’s operator report.</p>
+  </section>
+  <section aria-labelledby="replay">
+    <h2 id="replay">Replay the evidence</h2>
+    <p>Run the script with Python 3 to fetch both pinned files, verify their SHA-256 digests, and reproduce the excerpt diff in JSON. The JSON includes the alert time transcribed from the operator report.</p>
+    <div class="actions"><a class="button" download="replay_provider_change.py" href="data:text/x-python;base64,IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJSZXBsYXkgdGhlIEFudGhyb3BpYyBldmlkZW5jZSBleGFtcGxlIGFnYWluc3QgdHdvIHBpbm5lZCBwdWJsaWMgUlNTIGZpeHR1cmVzLiIiIgoKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBkaWZmbGliCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmZyb20gZW1haWwudXRpbHMgaW1wb3J0IHBhcnNlZGF0ZV90b19kYXRldGltZQpmcm9tIGh0bWwucGFyc2VyIGltcG9ydCBIVE1MUGFyc2VyCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIHVybGxpYi5lcnJvciBpbXBvcnQgVVJMRXJyb3IKZnJvbSB1cmxsaWIucmVxdWVzdCBpbXBvcnQgUmVxdWVzdCwgdXJsb3Blbgpmcm9tIHhtbC5ldHJlZSBpbXBvcnQgRWxlbWVudFRyZWUKCgpTT1VSQ0UgPSAiaHR0cHM6Ly9wbGF0Zm9ybS5jbGF1ZGUuY29tL2RvY3MvZW4vcmVsZWFzZS1ub3Rlcy9mZWVkLnhtbCIKUkVQT1NJVE9SWSA9ICJodHRwczovL2dpdGh1Yi5jb20vYmVudGxleXBhcmsvYWl3YXRjaCIKUkFXX0JBU0UgPSAiaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2JlbnRsZXlwYXJrL2Fpd2F0Y2giCkFMRVJUX0VWSURFTkNFID0gZiJ7UkVQT1NJVE9SWX0vaXNzdWVzLzE1NzAjcGhhc2UtMS1kYXRhLXJlYWQtMjAyNi0xMC0zMCIKRU5UUllfR1VJRCA9ICJodHRwczovL3BsYXRmb3JtLmNsYXVkZS5jb20vZG9jcy9lbi9yZWxlYXNlLW5vdGVzL292ZXJ2aWV3I29jdG9iZXItNy0yMDI2IgpBTk5PVU5DRURfT04gPSAiMjAyNi0xMC0wNyIKRVhDRVJQVCA9ICJmcm9tICQwLjIwIFVTRCB0byAkMC4xMCBVU0QgcGVyIG1pbGxpb24gdG9rZW5zOiAwLjA1eCB0aGUgYmFzZSBpbnB1dCBwcmljZSBpbnN0ZWFkIG9mIDAuMXguIgpNQVhfQllURVMgPSAyICogMTAyNCAqIDEwMjQKCkNBUFRVUkVTID0gKAogICAgewogICAgICAgICJjYXB0dXJlX2RhdGUiOiAiMjAyNi0xMC0wMSIsCiAgICAgICAgImNvbW1pdCI6ICJjYTZkMDA2MDA0MDQ1M2VmZmYzNjA1NDkzZThhYWE4NWNmMjBkM2YzIiwKICAgICAgICAiZ2l0X2Jsb2Jfc2hhMSI6ICI0MWNmODlkZWNiOWIyNjcyMWE5NDg4MjhjY2NhMWM3MGQ4NGM1ZGNmIiwKICAgICAgICAic2hhMjU2IjogIjk1YWQyNjlkZTlhMjhlNWYxZjkzZDkwYjZjMzAwYzFmMDI1NjVkZWIxMDM4OTYwODA0MWI0OTJkYWVmY2RjMjkiLAogICAgICAgICJzaXplX2J5dGVzIjogMTk3MjEwLAogICAgICAgICJjYXB0dXJlX3JlY29yZCI6IGYie1JFUE9TSVRPUll9L3B1bGwvMTU3NiIsCiAgICB9LAogICAgewogICAgICAgICJjYXB0dXJlX2RhdGUiOiAiMjAyNi0xMC0zMCIsCiAgICAgICAgImNvbW1pdCI6ICIyZDBjNTY1ZTVkYTc4MWFmNjAwOWZjNzUyNmJlNjFjOTY3Y2U1ZDA4IiwKICAgICAgICAiZ2l0X2Jsb2Jfc2hhMSI6ICIyYTgxOTZlYmM2YzNiNDIyMzVjOGJjNWIwZmQ1YWM5YjI1OWNmZWIzIiwKICAgICAgICAic2hhMjU2IjogIjAxMDQyYjY5MGI0YzQyNjdhNGFkN2MxYjFlNzA5OGYyYzU3MjU1NjRkYWFkMzVkZmI4NjAwZWE3MGI4M2RhY2EiLAogICAgICAgICJzaXplX2J5dGVzIjogNTg1NzEsCiAgICAgICAgImNhcHR1cmVfcmVjb3JkIjogZiJ7UkVQT1NJVE9SWX0vcHVsbC8xODY2IiwKICAgIH0sCikKCgpjbGFzcyBMaXN0SXRlbXMoSFRNTFBhcnNlcik6CiAgICAiIiJSZWNvdmVyIHBsYWluIHRleHQgZnJvbSB0aGUgdG9wLWxldmVsIGxpc3QgaXRlbXMgaW4gYW4gUlNTIGRlc2NyaXB0aW9uLiIiIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmKToKICAgICAgICBzdXBlcigpLl9faW5pdF9fKGNvbnZlcnRfY2hhcnJlZnM9VHJ1ZSkKICAgICAgICBzZWxmLmRlcHRoID0gMAogICAgICAgIHNlbGYucGFydHMgPSBbXQogICAgICAgIHNlbGYuaXRlbXMgPSBbXQoKICAgIGRlZiBoYW5kbGVfc3RhcnR0YWcoc2VsZiwgdGFnLCBhdHRycyk6CiAgICAgICAgaWYgdGFnID09ICJsaSI6CiAgICAgICAgICAgIHNlbGYuZGVwdGggKz0gMQoKICAgIGRlZiBoYW5kbGVfZW5kdGFnKHNlbGYsIHRhZyk6CiAgICAgICAgaWYgdGFnID09ICJsaSIgYW5kIHNlbGYuZGVwdGg6CiAgICAgICAgICAgIHNlbGYuZGVwdGggLT0gMQogICAgICAgICAgICBpZiBub3Qgc2VsZi5kZXB0aDoKICAgICAgICAgICAgICAgIHNlbGYuaXRlbXMuYXBwZW5kKCIgIi5qb2luKCIiLmpvaW4oc2VsZi5wYXJ0cykuc3BsaXQoKSkpCiAgICAgICAgICAgICAgICBzZWxmLnBhcnRzLmNsZWFyKCkKCiAgICBkZWYgaGFuZGxlX2RhdGEoc2VsZiwgZGF0YSk6CiAgICAgICAgaWYgc2VsZi5kZXB0aDoKICAgICAgICAgICAgc2VsZi5wYXJ0cy5hcHBlbmQoZGF0YSkKCgpkZWYgcmVhZF9jYXB0dXJlKGNhcHR1cmUsIGxvY2FsX2ZpbGUpOgogICAgZGF5ID0gY2FwdHVyZVsiY2FwdHVyZV9kYXRlIl0KICAgIHBhdGggPSBmIndvcmtlci9zcmMvX190ZXN0c19fL2ZpeHR1cmVzL2FudGhyb3BpYy1yZWxlYXNlLW5vdGVzLXtkYXl9LnhtbCIKICAgIHJldmlzaW9uX3BhdGggPSBmIntjYXB0dXJlWydjb21taXQnXX0ve3BhdGh9IgogICAgcmF3X3VybCA9IGYie1JBV19CQVNFfS97cmV2aXNpb25fcGF0aH0iCiAgICBpZiBsb2NhbF9maWxlOgogICAgICAgIHdpdGggbG9jYWxfZmlsZS5vcGVuKCJyYiIpIGFzIHN0cmVhbToKICAgICAgICAgICAgZGF0YSA9IHN0cmVhbS5yZWFkKE1BWF9CWVRFUyArIDEpCiAgICBlbHNlOgogICAgICAgIHJlcXVlc3QgPSBSZXF1ZXN0KHJhd191cmwsIGhlYWRlcnM9eyJVc2VyLUFnZW50IjogIlZlcmlQcm9vZi1wcm92aWRlci1jaGFuZ2UtZXhhbXBsZS8xLjAifSkKICAgICAgICB3aXRoIHVybG9wZW4ocmVxdWVzdCwgdGltZW91dD0yMCkgYXMgc3RyZWFtOgogICAgICAgICAgICBkYXRhID0gc3RyZWFtLnJlYWQoTUFYX0JZVEVTICsgMSkKCiAgICBpZiBsZW4oZGF0YSkgPiBNQVhfQllURVM6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmIntkYXl9IGNhcHR1cmUgZXhjZWVkcyB0aGUge01BWF9CWVRFU30tYnl0ZSByZWFkIGxpbWl0IikKICAgIHNoYTI1NiA9IGhhc2hsaWIuc2hhMjU2KGRhdGEpLmhleGRpZ2VzdCgpCiAgICBnaXRfYmxvYl9zaGExID0gaGFzaGxpYi5zaGExKGYiYmxvYiB7bGVuKGRhdGEpfVwwIi5lbmNvZGUoImFzY2lpIikgKyBkYXRhKS5oZXhkaWdlc3QoKQogICAgaWYgKGxlbihkYXRhKSwgc2hhMjU2LCBnaXRfYmxvYl9zaGExKSAhPSAoCiAgICAgICAgY2FwdHVyZVsic2l6ZV9ieXRlcyJdLCBjYXB0dXJlWyJzaGEyNTYiXSwgY2FwdHVyZVsiZ2l0X2Jsb2Jfc2hhMSJdCiAgICApOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiJ7ZGF5fSBjYXB0dXJlIGZhaWxlZCBpbnRlZ3JpdHkgdmVyaWZpY2F0aW9uIikKCiAgICBjaGFubmVsID0gRWxlbWVudFRyZWUuZnJvbXN0cmluZyhkYXRhKS5maW5kKCJjaGFubmVsIikKICAgIGlmIGNoYW5uZWwgaXMgTm9uZSBvciBub3QgY2hhbm5lbC5maW5kYWxsKCJpdGVtIik6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmIntkYXl9IGNhcHR1cmUgZG9lcyBub3QgY29udGFpbiBSU1MgZW50cmllcyIpCiAgICBtYXRjaGluZyA9IFtpdGVtIGZvciBpdGVtIGluIGNoYW5uZWwuZmluZGFsbCgiaXRlbSIpIGlmIGl0ZW0uZmluZHRleHQoImd1aWQiKSA9PSBFTlRSWV9HVUlEXQogICAgaWYgbGVuKG1hdGNoaW5nKSA+IDE6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmIntkYXl9IGNhcHR1cmUgY29udGFpbnMgZHVwbGljYXRlIGFubm91bmNlbWVudCBpZGVudGlmaWVycyIpCgogICAgZXhjZXJwdCA9IE5vbmUKICAgIGlmIG1hdGNoaW5nOgogICAgICAgIHB1YmxpY2F0aW9uX2RhdGUgPSBwYXJzZWRhdGVfdG9fZGF0ZXRpbWUobWF0Y2hpbmdbMF0uZmluZHRleHQoInB1YkRhdGUiLCAiIikpCiAgICAgICAgaWYgcHVibGljYXRpb25fZGF0ZS5kYXRlKCkuaXNvZm9ybWF0KCkgIT0gQU5OT1VOQ0VEX09OOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYie2RheX0gY2FwdHVyZSBjb250YWlucyBhbiB1bmV4cGVjdGVkIFJTUyBwdWJsaWNhdGlvbiBkYXRlIikKICAgICAgICBwYXJzZXIgPSBMaXN0SXRlbXMoKQogICAgICAgIHBhcnNlci5mZWVkKG1hdGNoaW5nWzBdLmZpbmR0ZXh0KCJkZXNjcmlwdGlvbiIsICIiKSkKICAgICAgICBwYXJzZXIuY2xvc2UoKQogICAgICAgIHJlbGV2YW50ID0gW2l0ZW0gZm9yIGl0ZW0gaW4gcGFyc2VyLml0ZW1zIGlmICJwcm9tcHQgY2FjaGUgcmVhZHMgb24gQ2xhdWRlIFNvbm5ldCA1LjUiIGluIGl0ZW1dCiAgICAgICAgaWYgbGVuKHJlbGV2YW50KSAhPSAxIG9yIEVYQ0VSUFQgbm90IGluIHJlbGV2YW50WzBdOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYie2RheX0gY2FwdHVyZSBkb2VzIG5vdCBjb250YWluIHRoZSBleHBlY3RlZCBwcmljZSBhbm5vdW5jZW1lbnQiKQogICAgICAgIGV4Y2VycHQgPSBFWENFUlBUCgogICAgcmV0dXJuIHsKICAgICAgICAqKmNhcHR1cmUsCiAgICAgICAgInJlcG9zaXRvcnlfc25hcHNob3QiOiBmIntSRVBPU0lUT1JZfS9ibG9iL3tyZXZpc2lvbl9wYXRofSIsCiAgICAgICAgInJhd19zbmFwc2hvdCI6IHJhd191cmwsCiAgICAgICAgImVudHJ5X3ByZXNlbnQiOiBib29sKG1hdGNoaW5nKSwKICAgICAgICAiZXhhY3RfZXhjZXJwdCI6IGV4Y2VycHQsCiAgICB9CgoKZGVmIHJlcGxheShiZWZvcmVfZmlsZSwgYWZ0ZXJfZmlsZSk6CiAgICBiZWZvcmUgPSByZWFkX2NhcHR1cmUoQ0FQVFVSRVNbMF0sIGJlZm9yZV9maWxlKQogICAgYWZ0ZXIgPSByZWFkX2NhcHR1cmUoQ0FQVFVSRVNbMV0sIGFmdGVyX2ZpbGUpCiAgICBpZiBiZWZvcmVbImVudHJ5X3ByZXNlbnQiXSBvciBub3QgYWZ0ZXJbImVudHJ5X3ByZXNlbnQiXToKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCJFeHBlY3RlZCB0aGUgYW5ub3VuY2VtZW50IHRvIGFwcGVhciBvbmx5IGluIHRoZSBsYXRlciBjYXB0dXJlIikKCiAgICBleGNlcnB0X2RpZmYgPSAiXG4iLmpvaW4oZGlmZmxpYi51bmlmaWVkX2RpZmYoCiAgICAgICAgW10sIFthZnRlclsiZXhhY3RfZXhjZXJwdCJdXSwgZnJvbWZpbGU9YmVmb3JlWyJjYXB0dXJlX2RhdGUiXSwKICAgICAgICB0b2ZpbGU9YWZ0ZXJbImNhcHR1cmVfZGF0ZSJdLCBsaW5ldGVybT0iIiwKICAgICkpCiAgICByZXR1cm4gewogICAgICAgICJzY2hlbWEiOiAidmVyaXByb29mLnByb3ZpZGVyLWNoYW5nZS1leGFtcGxlLnYxIiwKICAgICAgICAicHJvdmlkZXIiOiAiQW50aHJvcGljIiwKICAgICAgICAicHJvdmlkZXJfZmVlZCI6IFNPVVJDRSwKICAgICAgICAiYW5ub3VuY2VtZW50X2RhdGUiOiBBTk5PVU5DRURfT04sCiAgICAgICAgImFubm91bmNlbWVudF9pZCI6IEVOVFJZX0dVSUQsCiAgICAgICAgImNoYW5nZSI6IHsKICAgICAgICAgICAgIm1vZGVsIjogIkNsYXVkZSBTb25uZXQgNS41IiwKICAgICAgICAgICAgIm1ldHJpYyI6ICJwcm9tcHQgY2FjaGUgcmVhZHMiLAogICAgICAgICAgICAidW5pdCI6ICJVU0QgcGVyIG1pbGxpb24gdG9rZW5zIiwKICAgICAgICAgICAgInByZXZpb3VzX3JhdGVfcmVwb3J0ZWRfYnlfcHJvdmlkZXIiOiAiMC4yMCIsCiAgICAgICAgICAgICJuZXdfcmF0ZV9yZXBvcnRlZF9ieV9wcm92aWRlciI6ICIwLjEwIiwKICAgICAgICAgICAgInNjb3BlIjogImhpc3RvcmljYWwgYW5ub3VuY2VtZW50IiwKICAgICAgICB9LAogICAgICAgICJhbGVydCI6IHsKICAgICAgICAgICAgInN5c3RlbSI6ICJBSVdhdGNoIiwKICAgICAgICAgICAgInRpdGxlIjogIkFudGhyb3BpYyDigJQgcHJpY2luZyAoMjAyNi0xMC0wNykiLAogICAgICAgICAgICAic2VudF9hdF91dGMiOiAiMjAyNi0xMC0wN1QxODowMjowMFoiLAogICAgICAgICAgICAidGltZV9wcmVjaXNpb24iOiAibWludXRlIiwKICAgICAgICAgICAgImV2aWRlbmNlIjogQUxFUlRfRVZJREVOQ0UsCiAgICAgICAgICAgICJldmlkZW5jZV9zY29wZSI6ICJvcGVyYXRvci1jb25maXJtZWQgZGVsaXZlcnkgZG9jdW1lbnRlZCBpbiBpc3N1ZSAjMTU3MCIsCiAgICAgICAgfSwKICAgICAgICAic25hcHNob3RzIjogW2JlZm9yZSwgYWZ0ZXJdLAogICAgICAgICJleGNlcnB0X2RpZmYiOiBleGNlcnB0X2RpZmYsCiAgICAgICAgInZlcmlmaWNhdGlvbl9zY29wZSI6ICJpbnRlZ3JpdHkgb2YgcmVwb3NpdG9yeSBmaXh0dXJlcyBhbmQgdGhlIHNlbGVjdGVkIGFubm91bmNlbWVudCBleGNlcnB0IiwKICAgIH0KCgpkZWYgbWFpbigpOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tYmVmb3JlLWZpbGUiLCB0eXBlPVBhdGgsIGhlbHA9IlJlYWQgYSBsb2NhbCBjb3B5IG9mIHRoZSBPY3RvYmVyIDEgUlNTIGZpeHR1cmUiKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1hZnRlci1maWxlIiwgdHlwZT1QYXRoLCBoZWxwPSJSZWFkIGEgbG9jYWwgY29weSBvZiB0aGUgT2N0b2JlciAzMCBSU1MgZml4dHVyZSIpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgdHJ5OgogICAgICAgIHJlY2VpcHQgPSByZXBsYXkoYXJncy5iZWZvcmVfZmlsZSwgYXJncy5hZnRlcl9maWxlKQogICAgZXhjZXB0IChPU0Vycm9yLCBVUkxFcnJvciwgVmFsdWVFcnJvciwgRWxlbWVudFRyZWUuUGFyc2VFcnJvcikgYXMgZXhjOgogICAgICAgIHBhcnNlci5leGl0KDEsIGYiUmVwbGF5IGZhaWxlZDoge2V4Y31cbiIpCiAgICBwcmludChqc29uLmR1bXBzKHJlY2VpcHQsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK">Download replay script</a><a class="button secondary" download="provider-change-receipt.json" href="data:application/json;base64,ewogICJzY2hlbWEiOiAidmVyaXByb29mLnByb3ZpZGVyLWNoYW5nZS1leGFtcGxlLnYxIiwKICAicHJvdmlkZXIiOiAiQW50aHJvcGljIiwKICAicHJvdmlkZXJfZmVlZCI6ICJodHRwczovL3BsYXRmb3JtLmNsYXVkZS5jb20vZG9jcy9lbi9yZWxlYXNlLW5vdGVzL2ZlZWQueG1sIiwKICAiYW5ub3VuY2VtZW50X2RhdGUiOiAiMjAyNi0xMC0wNyIsCiAgImFubm91bmNlbWVudF9pZCI6ICJodHRwczovL3BsYXRmb3JtLmNsYXVkZS5jb20vZG9jcy9lbi9yZWxlYXNlLW5vdGVzL292ZXJ2aWV3I29jdG9iZXItNy0yMDI2IiwKICAiY2hhbmdlIjogewogICAgIm1vZGVsIjogIkNsYXVkZSBTb25uZXQgNS41IiwKICAgICJtZXRyaWMiOiAicHJvbXB0IGNhY2hlIHJlYWRzIiwKICAgICJ1bml0IjogIlVTRCBwZXIgbWlsbGlvbiB0b2tlbnMiLAogICAgInByZXZpb3VzX3JhdGVfcmVwb3J0ZWRfYnlfcHJvdmlkZXIiOiAiMC4yMCIsCiAgICAibmV3X3JhdGVfcmVwb3J0ZWRfYnlfcHJvdmlkZXIiOiAiMC4xMCIsCiAgICAic2NvcGUiOiAiaGlzdG9yaWNhbCBhbm5vdW5jZW1lbnQiCiAgfSwKICAiYWxlcnQiOiB7CiAgICAic3lzdGVtIjogIkFJV2F0Y2giLAogICAgInRpdGxlIjogIkFudGhyb3BpYyDigJQgcHJpY2luZyAoMjAyNi0xMC0wNykiLAogICAgInNlbnRfYXRfdXRjIjogIjIwMjYtMTAtMDdUMTg6MDI6MDBaIiwKICAgICJ0aW1lX3ByZWNpc2lvbiI6ICJtaW51dGUiLAogICAgImV2aWRlbmNlIjogImh0dHBzOi8vZ2l0aHViLmNvbS9iZW50bGV5cGFyay9haXdhdGNoL2lzc3Vlcy8xNTcwI3BoYXNlLTEtZGF0YS1yZWFkLTIwMjYtMTAtMzAiLAogICAgImV2aWRlbmNlX3Njb3BlIjogIm9wZXJhdG9yLWNvbmZpcm1lZCBkZWxpdmVyeSBkb2N1bWVudGVkIGluIGlzc3VlICMxNTcwIgogIH0sCiAgInNuYXBzaG90cyI6IFsKICAgIHsKICAgICAgImNhcHR1cmVfZGF0ZSI6ICIyMDI2LTEwLTAxIiwKICAgICAgImNvbW1pdCI6ICJjYTZkMDA2MDA0MDQ1M2VmZmYzNjA1NDkzZThhYWE4NWNmMjBkM2YzIiwKICAgICAgImdpdF9ibG9iX3NoYTEiOiAiNDFjZjg5ZGVjYjliMjY3MjFhOTQ4ODI4Y2NjYTFjNzBkODRjNWRjZiIsCiAgICAgICJzaGEyNTYiOiAiOTVhZDI2OWRlOWEyOGU1ZjFmOTNkOTBiNmMzMDBjMWYwMjU2NWRlYjEwMzg5NjA4MDQxYjQ5MmRhZWZjZGMyOSIsCiAgICAgICJzaXplX2J5dGVzIjogMTk3MjEwLAogICAgICAiY2FwdHVyZV9yZWNvcmQiOiAiaHR0cHM6Ly9naXRodWIuY29tL2JlbnRsZXlwYXJrL2Fpd2F0Y2gvcHVsbC8xNTc2IiwKICAgICAgInJlcG9zaXRvcnlfc25hcHNob3QiOiAiaHR0cHM6Ly9naXRodWIuY29tL2JlbnRsZXlwYXJrL2Fpd2F0Y2gvYmxvYi9jYTZkMDA2MDA0MDQ1M2VmZmYzNjA1NDkzZThhYWE4NWNmMjBkM2YzL3dvcmtlci9zcmMvX190ZXN0c19fL2ZpeHR1cmVzL2FudGhyb3BpYy1yZWxlYXNlLW5vdGVzLTIwMjYtMTAtMDEueG1sIiwKICAgICAgInJhd19zbmFwc2hvdCI6ICJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYmVudGxleXBhcmsvYWl3YXRjaC9jYTZkMDA2MDA0MDQ1M2VmZmYzNjA1NDkzZThhYWE4NWNmMjBkM2YzL3dvcmtlci9zcmMvX190ZXN0c19fL2ZpeHR1cmVzL2FudGhyb3BpYy1yZWxlYXNlLW5vdGVzLTIwMjYtMTAtMDEueG1sIiwKICAgICAgImVudHJ5X3ByZXNlbnQiOiBmYWxzZSwKICAgICAgImV4YWN0X2V4Y2VycHQiOiBudWxsCiAgICB9LAogICAgewogICAgICAiY2FwdHVyZV9kYXRlIjogIjIwMjYtMTAtMzAiLAogICAgICAiY29tbWl0IjogIjJkMGM1NjVlNWRhNzgxYWY2MDA5ZmM3NTI2YmU2MWM5NjdjZTVkMDgiLAogICAgICAiZ2l0X2Jsb2Jfc2hhMSI6ICIyYTgxOTZlYmM2YzNiNDIyMzVjOGJjNWIwZmQ1YWM5YjI1OWNmZWIzIiwKICAgICAgInNoYTI1NiI6ICIwMTA0MmI2OTBiNGM0MjY3YTRhZDdjMWIxZTcwOThmMmM1NzI1NTY0ZGFhZDM1ZGZiODYwMGVhNzBiODNkYWNhIiwKICAgICAgInNpemVfYnl0ZXMiOiA1ODU3MSwKICAgICAgImNhcHR1cmVfcmVjb3JkIjogImh0dHBzOi8vZ2l0aHViLmNvbS9iZW50bGV5cGFyay9haXdhdGNoL3B1bGwvMTg2NiIsCiAgICAgICJyZXBvc2l0b3J5X3NuYXBzaG90IjogImh0dHBzOi8vZ2l0aHViLmNvbS9iZW50bGV5cGFyay9haXdhdGNoL2Jsb2IvMmQwYzU2NWU1ZGE3ODFhZjYwMDlmYzc1MjZiZTYxYzk2N2NlNWQwOC93b3JrZXIvc3JjL19fdGVzdHNfXy9maXh0dXJlcy9hbnRocm9waWMtcmVsZWFzZS1ub3Rlcy0yMDI2LTEwLTMwLnhtbCIsCiAgICAgICJyYXdfc25hcHNob3QiOiAiaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2JlbnRsZXlwYXJrL2Fpd2F0Y2gvMmQwYzU2NWU1ZGE3ODFhZjYwMDlmYzc1MjZiZTYxYzk2N2NlNWQwOC93b3JrZXIvc3JjL19fdGVzdHNfXy9maXh0dXJlcy9hbnRocm9waWMtcmVsZWFzZS1ub3Rlcy0yMDI2LTEwLTMwLnhtbCIsCiAgICAgICJlbnRyeV9wcmVzZW50IjogdHJ1ZSwKICAgICAgImV4YWN0X2V4Y2VycHQiOiAiZnJvbSAkMC4yMCBVU0QgdG8gJDAuMTAgVVNEIHBlciBtaWxsaW9uIHRva2VuczogMC4wNXggdGhlIGJhc2UgaW5wdXQgcHJpY2UgaW5zdGVhZCBvZiAwLjF4LiIKICAgIH0KICBdLAogICJleGNlcnB0X2RpZmYiOiAiLS0tIDIwMjYtMTAtMDFcbisrKyAyMDI2LTEwLTMwXG5AQCAtMCwwICsxIEBAXG4rZnJvbSAkMC4yMCBVU0QgdG8gJDAuMTAgVVNEIHBlciBtaWxsaW9uIHRva2VuczogMC4wNXggdGhlIGJhc2UgaW5wdXQgcHJpY2UgaW5zdGVhZCBvZiAwLjF4LiIsCiAgInZlcmlmaWNhdGlvbl9zY29wZSI6ICJpbnRlZ3JpdHkgb2YgcmVwb3NpdG9yeSBmaXh0dXJlcyBhbmQgdGhlIHNlbGVjdGVkIGFubm91bmNlbWVudCBleGNlcnB0Igp9Cg==">Download replay JSON</a></div>
+    <pre><code>python3 replay_provider_change.py</code></pre>
+    <details>
+      <summary>Replay with local copies</summary>
+      <p>Save both Raw XML files above next to the script with the filenames shown below. Then run the same check offline.</p>
+      <pre><code>python3 replay_provider_change.py \
+  --before-file anthropic-release-notes-2026-10-01.xml \
+  --after-file anthropic-release-notes-2026-10-30.xml</code></pre>
+    </details>
+  </section>
+  <footer>
+    <p>This example documents a historical pricing announcement and its reported alert.</p>
+    <p><a href="https://platform.claude.com/docs/en/release-notes/overview#october-7-2026">Anthropic release notes entry</a> · <a href="https://platform.claude.com/docs/en/release-notes/feed.xml">Original provider RSS feed</a></p>
+  </footer>
+</main>
+</body>
+</html>

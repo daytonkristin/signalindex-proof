@@ -1,0 +1,51 @@
+{
+  "schema": "veriproof.provider-change-example.v1",
+  "provider": "Anthropic",
+  "provider_feed": "https://platform.claude.com/docs/en/release-notes/feed.xml",
+  "announcement_date": "2026-10-07",
+  "announcement_id": "https://platform.claude.com/docs/en/release-notes/overview#october-7-2026",
+  "change": {
+    "model": "Claude Sonnet 5.5",
+    "metric": "prompt cache reads",
+    "unit": "USD per million tokens",
+    "previous_rate_reported_by_provider": "0.20",
+    "new_rate_reported_by_provider": "0.10",
+    "scope": "historical announcement"
+  },
+  "alert": {
+    "system": "AIWatch",
+    "title": "Anthropic — pricing (2026-10-07)",
+    "sent_at_utc": "2026-10-07T18:02:00Z",
+    "time_precision": "minute",
+    "evidence": "https://github.com/bentleypark/aiwatch/issues/1570#phase-1-data-read-2026-10-30",
+    "evidence_scope": "operator-confirmed delivery documented in issue #1570"
+  },
+  "snapshots": [
+    {
+      "capture_date": "2026-10-01",
+      "commit": "ca6d0060040453efff3605493e8aaa85cf20d3f3",
+      "git_blob_sha1": "41cf89decb9b26721a948828ccca1c70d84c5dcf",
+      "sha256": "95ad269de9a28e5f1f93d90b6c300c1f02565deb10389608041b492daefcdc29",
+      "size_bytes": 197210,
+      "capture_record": "https://github.com/bentleypark/aiwatch/pull/1576",
+      "repository_snapshot": "https://github.com/bentleypark/aiwatch/blob/ca6d0060040453efff3605493e8aaa85cf20d3f3/worker/src/__tests__/fixtures/anthropic-release-notes-2026-10-01.xml",
+      "raw_snapshot": "https://raw.githubusercontent.com/bentleypark/aiwatch/ca6d0060040453efff3605493e8aaa85cf20d3f3/worker/src/__tests__/fixtures/anthropic-release-notes-2026-10-01.xml",
+      "entry_present": false,
+      "exact_excerpt": null
+    },
+    {
+      "capture_date": "2026-10-30",
+      "commit": "2d0c565e5da781af6009fc7526be61c967ce5d08",
+      "git_blob_sha1": "2a8196ebc6c3b42235c8bc5b0fd5ac9b259cfeb3",
+      "sha256": "01042b690b4c4267a4ad7c1b1e7098f2c5725564daad35dfb8600ea70b83daca",
+      "size_bytes": 58571,
+      "capture_record": "https://github.com/bentleypark/aiwatch/pull/1866",
+      "repository_snapshot": "https://github.com/bentleypark/aiwatch/blob/2d0c565e5da781af6009fc7526be61c967ce5d08/worker/src/__tests__/fixtures/anthropic-release-notes-2026-10-30.xml",
+      "raw_snapshot": "https://raw.githubusercontent.com/bentleypark/aiwatch/2d0c565e5da781af6009fc7526be61c967ce5d08/worker/src/__tests__/fixtures/anthropic-release-notes-2026-10-30.xml",
+      "entry_present": true,
+      "exact_excerpt": "from $0.20 USD to $0.10 USD per million tokens: 0.05x the base input price instead of 0.1x."
+    }
+  ],
+  "excerpt_diff": "--- 2026-10-01\n+++ 2026-10-30\n@@ -0,0 +1 @@\n+from $0.20 USD to $0.10 USD per million tokens: 0.05x the base input price instead of 0.1x.",
+  "verification_scope": "integrity of repository fixtures and the selected announcement excerpt"
+}
